@@ -1,6 +1,8 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
+  "appName": "BATTLEX",
+  "packageName": "com.batllex.app",
   "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "permissions": [
+    "vibrate"
+  ]
 }
